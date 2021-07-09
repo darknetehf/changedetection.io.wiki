@@ -1,0 +1,1 @@
+- Using @ in your mailtos/smtps password, see https://github.com/caronc/apprise/issues/400
