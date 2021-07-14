@@ -1,8 +1,16 @@
 You need to enable the `USE_X_SETTINGS` environment variable in the application for it to respect the headers sent from nginx
 
+Without this, the application will not listen to the following variables
+
+```
+ proxy_set_header Host "localhost";
+ proxy_set_header X-Forwarded-Prefix /app;
+```
+
 Easiest example is to create an extra docker-compose YML file and run it with the shipped version
 
 Create a `docker-compose.nginx.yml`, `expose` may not be what you want, but up to you.
+
 
 ```
 version: '2'
