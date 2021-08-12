@@ -5,19 +5,14 @@ The backend can be configured to fetch pages via Chrome using the built in [WebD
 **Note:** The `selenium/standalone-chrome-debug:3.141.59` image does **NOT** support _ARM/RaspberryPi_ or _Windows_ type devices, please don't make a support request that it does not work when rPi - it will be deleted.
 
 ```
-#    browser-chrome:
-#        hostname: browser-chrome
-#        image: selenium/standalone-chrome-debug:3.141.59
-#       Doesnt need to be exposed on the host
-#        ports:
-#          - 4444:4444
-#        environment:
-#            - VNC_NO_PASSWORD=1
-#        volumes:
-#            # Workaround to avoid the browser crashing inside a docker container
-#            # See https://github.com/SeleniumHQ/docker-selenium#quick-start
-#            - /dev/shm:/dev/shm
-#        restart: unless-stopped
+    browser-chrome:
+        hostname: browser-chrome
+        image: selenium/standalone-chrome-debug:3.141.59
+        volumes:
+            # Workaround to avoid the browser crashing inside a docker container
+            # See https://github.com/SeleniumHQ/docker-selenium#quick-start
+            - /dev/shm:/dev/shm
+        restart: unless-stopped
 ```
 
 Then visit `/settings` and `[Fetching]` tab and enable the WebDriver/Chrome option
