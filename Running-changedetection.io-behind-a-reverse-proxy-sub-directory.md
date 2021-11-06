@@ -53,7 +53,8 @@ server {
     }
 }
 ```
-Note the trailing `'/'` on the location line. This is needed to display some css elements correctly.
+
+*Note the trailing `'/'` on the location line. This is needed to display some css elements correctly.*
 
 
 Then simply
