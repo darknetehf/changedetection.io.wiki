@@ -46,13 +46,14 @@ server {
     listen 80;
     server_name localhost;
 
-    location /app {
+    location /app/ {
         proxy_pass http://changedetection-app:5000/;
         proxy_set_header Host "localhost";
         proxy_set_header X-Forwarded-Prefix /app;
     }
 }
 ```
+Note the trailing `'/'` on the location line. This is needed to display some css elements correctly.
 
 
 Then simply
