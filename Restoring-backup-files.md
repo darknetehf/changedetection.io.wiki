@@ -4,7 +4,7 @@ Important first is to stop the changedetection.io instance, as it will be monito
 
     docker kill changedetection.io
 
-Change the path in `BACKUP_PATH` to be the FULL path the file..
+Change the path in `BACKUP_PATH` to be the FULL path to the export backup backup Zip file
 
 
 ```
