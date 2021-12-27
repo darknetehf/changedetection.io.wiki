@@ -3,4 +3,4 @@
 - Make sure you're not exceeding your target notification service message length when using `{current_snapshot}`, `{diff}` or `{diff_full}` tokens
 
 ## Discord
-There's a limit of 2,000 characters total notification length  (See https://github.com/dgtlmoon/changedetection.io/issues/323) 
+- There's a limit of 2,000 characters total notification length  (See https://github.com/dgtlmoon/changedetection.io/issues/323) - in this case it will fail silently.
