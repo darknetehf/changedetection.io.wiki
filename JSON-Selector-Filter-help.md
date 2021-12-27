@@ -19,4 +19,4 @@ Some ideas, if you want to select where a value is set to something
 ]
 ```
 
-Try 'json:$[?(@.status==3)]'
+Try `json:$[?(@.status==3)]`
