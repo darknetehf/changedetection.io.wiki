@@ -1,6 +1,3 @@
-## Plain HTTP requests
-
-
 A proxy for ChangeDetection.io can be configured by setting environment the 
 `HTTP_PROXY`, `HTTPS_PROXY` variables, examples are also in the `docker-compose.yml`
 
