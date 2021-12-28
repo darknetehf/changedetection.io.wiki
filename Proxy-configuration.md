@@ -17,7 +17,7 @@ This proxy support also extends to the notifications https://github.com/caronc/a
 
 ## WebDriver requests
 
-WebDriver requires a separate/different environmental variables configuration, they are
+WebDriver requires a separate/different environmental variables configuration, they are named
 
 ```
 webdriver_ftpProxy
