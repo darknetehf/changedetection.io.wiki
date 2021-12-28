@@ -39,6 +39,8 @@ networks:
   changenet:
 ```
 
+## NGINX
+
 And an example `nginx.conf`
 
 ```
