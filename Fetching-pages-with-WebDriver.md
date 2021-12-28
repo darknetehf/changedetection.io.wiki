@@ -20,7 +20,7 @@ If using docker (instead of docker-compose) the following will get ChangeDetecti
 docker run -d \
   --name changedetection.io \
   --restart always \
-  -p 5555:5000 \
+  -p 5000:5000 \
   -e WEBDRIVER_URL="http://localhost:4444/wd/hub" \
   -v datastore-volume:/datastore \
   dgtlmoon/changedetection.io
