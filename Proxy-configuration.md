@@ -20,6 +20,7 @@ This proxy support also extends to the notifications https://github.com/caronc/a
 WebDriver requires a separate/different environmental variables configuration, they are named
 
 ```
+webdriver_proxyType
 webdriver_ftpProxy
 webdriver_httpProxy
 webdriver_noProxy
@@ -29,4 +30,5 @@ webdriver_autodetect
 webdriver_socksProxy
 webdriver_socksUsername
 webdriver_socksPassword
+webdriver_socksVersion
 ```
