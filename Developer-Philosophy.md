@@ -1,4 +1,4 @@
-My goal is to keep the technology stack relatively 'short', I want people to feel that they can commit meaningful changes and don't want to restrict committers to people who only know Vue/React/Angular/Whatever framework, The only framework I feel that is an excellent fit is the Flask Python framework.
+My goal is to keep the technology stack relatively 'flat', I want people to feel that they can commit meaningful changes and don't want to restrict committers to people who only know Vue/React/Angular/Whatever framework, The only framework I feel that is an excellent fit is the Flask Python framework.
 
 The internet as of 2022 is plastered with domain-specific frameworks that are too difficult to learn deeply, and even then no one wants to contrib to that codebase.
 
