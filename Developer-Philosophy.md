@@ -6,4 +6,4 @@ Although in the future I agree that absolutely using VueJS or similar in the fro
 
 The other exception is for using a SASS preprocessor to save your brain when writing a lot of CSS, however even the world of `node` leaves a lot to be desired, I have documented as much as possible the node version and steps to rebuild the theme.
 
-On the topic of storage (`store.py`) yes I agree this is kind of crazy, but on the other hand, it's working very well, however if I do come across a nice non-SQL way to store this data that wont result in a lot of domain-specific integration code, i'm definitely for it.
+On the topic of storage (`store.py`) yes I agree this is kind of crazy, but on the other hand, it's working very well, however if I do come across a nice non-SQL way to store this data that wont result in a lot of domain-specific integration code, I'm definitely for it.
