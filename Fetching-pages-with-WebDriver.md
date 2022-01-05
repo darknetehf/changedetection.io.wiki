@@ -46,4 +46,4 @@ The URL for the WebDriver interface is set with the `WEBDRIVER_URL` environment 
 
 ## Raspberry Pi
 
-Known to work with RaspberryPi-4 Use the `seleniarm/standalone-chromium:4.0.0-20211213` `image:`
+Known to work with RaspberryPi-4 Use the `seleniarm/standalone-chromium:4.0.0-20211213` as `image:`
