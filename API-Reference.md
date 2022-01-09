@@ -1,7 +1,7 @@
 We are slowly building out handy APIs for integration.
 
 
-## Get current snapshot
+## Get Current Snapshot
 
 Returns the current text snapshot available
 
