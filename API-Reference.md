@@ -1,17 +1,17 @@
-# Get current snapshot
+## Get current snapshot
 
 Returns the current text snapshot available
 
-## Authentication
+### Authentication
 Requires password/session if logged in, otherwise none (default)
 
-## URL
+### URL
 `GET api/{uuid}/snapshot/current`
 
 | Parameter      | Type | Description | Required |
 | ----------- | ----------- |----------- |----------- |
 | `uuid`      | string       | UUID of the watch | required |
 
-## Response
+### Response
 
 `text/plain` of the snapshot
