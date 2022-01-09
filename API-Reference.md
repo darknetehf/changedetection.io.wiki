@@ -1,3 +1,6 @@
+We are slowly building out handy API's for integration.
+
+
 ## Get current snapshot
 
 Returns the current text snapshot available
