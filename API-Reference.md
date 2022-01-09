@@ -1,4 +1,4 @@
-We are slowly building out handy API's for integration.
+We are slowly building out handy APIs for integration.
 
 
 ## Get current snapshot
