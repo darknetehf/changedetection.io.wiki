@@ -6,3 +6,4 @@
 
 ## Email
 - Using a `@` in your mailtos/smtps password, see https://github.com/caronc/apprise/issues/400
+- There are specific apprise helpers for yahoomail, gmail, etc https://github.com/caronc/apprise/wiki/Notify_email
