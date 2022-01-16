@@ -1,3 +1,7 @@
+To just indent a response, for better diffs, use `json:$`.
+
+***
+
 Some ideas, if you want to select where a value is set to something
 
 ```
