@@ -22,7 +22,7 @@ docker run -d \
   --restart unless-stopped \
   -p 4444:4444 \
   --shm-size="2g" \
-  seleniarm/standalone-chromium
+  selenium/standalone-chrome-debug:3.141.59
 
 docker run -d \
   --name changedetection.io \
