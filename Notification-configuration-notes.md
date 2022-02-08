@@ -6,7 +6,7 @@ Discord and Telegram notifications are not super reliable on these devices, this
 
 Looks like there's an issue with some `ARMv7` devices https://github.com/dgtlmoon/changedetection.io/issues/217#issuecomment-1013917577 https://github.com/dgtlmoon/changedetection.io/discussions/366 - this is not fixable by my and has something todo either with the cross platform docker system or apprise
 
-Also https://github.com/dgtlmoon/changedetection.io/issues/407
+Also https://github.com/dgtlmoon/changedetection.io/issues/407 (rPi "permission denied")
 
 ## Discord
 - There's a limit of 2,000 characters total notification length  (See https://github.com/dgtlmoon/changedetection.io/issues/323) - in this case it will fail silently.
