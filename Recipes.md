@@ -6,5 +6,5 @@ Twitter is a little difficult but not impossible, their layout doesnt suite mach
 
 Example for: https://twitter.com/blue3devs
 
-`CSS/JSON/XPATH Filter` = `article'
+`CSS/JSON/XPATH Filter` = `article`
 
