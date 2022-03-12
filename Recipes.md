@@ -7,4 +7,5 @@ Twitter is a little difficult but not impossible, their layout doesnt suite mach
 Example for: https://twitter.com/blue3devs
 
 Grab only the tweets `CSS/JSON/XPATH Filter` = `article`
+
 Filter out the whitespace around the likes/shares counter  `Ignore Text` = `/\s{3,}\d/`
