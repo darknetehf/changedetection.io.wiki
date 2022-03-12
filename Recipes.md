@@ -2,9 +2,9 @@
 
 _**Requires Chrome webdriver enabled**_
 
-Twitter is a little difficult but not impossible, their layout doesnt suite machine parsing so it will break the layout in the text conversion, but otherwise works
+Twitter is a little difficult but not impossible, their layout doesnt suite machine parsing so it will break the layout in the text conversion, but otherwise works. _Twitter could change this at anytime_
 
 Example for: https://twitter.com/blue3devs
 
-`CSS/JSON/XPATH Filter` = `article`
-
+Grab only the tweets `CSS/JSON/XPATH Filter` = `article`
+Filter out the whitespace around the likes/shares counter  `Ignore Text` = `/\s{3,}\d/`
