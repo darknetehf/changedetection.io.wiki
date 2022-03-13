@@ -15,6 +15,10 @@ Also https://github.com/dgtlmoon/changedetection.io/issues/407 (rPi "permission 
 - Using a `@` in your mailtos/smtps password, see https://github.com/caronc/apprise/issues/400
 - There are specific apprise helpers for yahoomail, gmail, etc https://github.com/caronc/apprise/wiki/Notify_email
 
+## JSON
+
+Use the `jsons://` notification type and simply set the body in the "Notification body"
+
 ### Example
 
 Your SMTP server is located at `mail.mycompany.com` and your target email address is `steve@gmail.com`
