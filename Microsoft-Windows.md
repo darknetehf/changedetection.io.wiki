@@ -1,4 +1,18 @@
-Official information coming soon!
+**1. Download and install Python**
 
-Check these issues 
-- https://github.com/dgtlmoon/changedetection.io/issues/420
+https://www.python.org/downloads/windows/ always use the official latest stable release (tested with 3.10), this installer comes with "Pip" the package manager, which will make the rest easy.
+
+**2. Install changedetection.io using the pip3 command**
+
+Open a command box (`cmd` command from the start-bar) and then `pip3 install changedetection.io`
+
+![image](https://user-images.githubusercontent.com/275001/159663552-bcd3392a-18c4-46ab-98ad-12ae2e81020b.png)
+
+**3. Start changedetection.io from the command line**
+
+Simply run `changedetection.py`
+
+![image](https://user-images.githubusercontent.com/275001/159664229-76e5fabc-d033-4536-8411-809a54071434.png)
+
+Now visit http://127.0.0.1:5000
+
