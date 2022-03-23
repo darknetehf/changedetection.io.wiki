@@ -16,3 +16,4 @@ Simply run `changedetection.py`
 
 Now visit http://127.0.0.1:5000
 
+You can specify other commands like `-d` (different storage path for the data) and `-p` different network port
