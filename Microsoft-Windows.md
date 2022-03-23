@@ -14,7 +14,13 @@ Simply run `changedetection.py`
 
 ![image](https://user-images.githubusercontent.com/275001/159664229-76e5fabc-d033-4536-8411-809a54071434.png)
 
+**4. Visit your installation**
+
 Now visit http://127.0.0.1:5000
+
+
+
+***
 
 You can specify other commands like `-d` (different storage path for the data) and `-p` different network port
 
