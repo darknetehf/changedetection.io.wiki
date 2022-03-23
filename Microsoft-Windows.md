@@ -18,6 +18,11 @@ Simply run `changedetection.py`
 
 Now visit http://127.0.0.1:5000
 
+You should see the user-interface
+
+![image](https://user-images.githubusercontent.com/275001/159666210-6a8878d0-edaf-46a9-8aeb-35a394929688.png)
+
+Enjoy :)
 
 
 ***
