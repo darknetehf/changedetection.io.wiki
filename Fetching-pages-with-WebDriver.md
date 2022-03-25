@@ -2,6 +2,8 @@ Javascript support / Fetching via WebDriver
 
 The backend can be configured to fetch pages via Chrome using the built in [WebDriver](https://www.selenium.dev/documentation/webdriver/) network interface, this is mainly used where the pages you are watching are using Javascript to render the page content (the basic fetcher does not execute any JS!), The easiest way is to enable it is to uncomment the following in your local [docker-compose.yml](https://github.com/dgtlmoon/changedetection.io/blob/master/docker-compose.yml) and restart your docker-compose. 
 
+## Linux / RaspberryPi / Ubuntu / etc
+
 **Note:** RaspberryPi needs a different selenium/webdriver runner, please edit your `docker-compose.yml` and use the recommended RaspberryPi image [more information here](https://github.com/dgtlmoon/changedetection.io/blob/271181968f4a303041164b719d3affbe2d1a5181/docker-compose.yml#L47)
 
 ```
@@ -40,11 +42,16 @@ Then visit `/settings` and `[Fetching]` tab and enable the WebDriver/Chrome opti
 The URL for the WebDriver interface is set with the `WEBDRIVER_URL` environment variable (`http://browser-chrome:4444/wd/hub` by default)
 
 
-## Raspberry Pi
+### Raspberry Pi notes
 
 Known to work with RaspberryPi-4 Use the `seleniarm/standalone-chromium:4.0.0-20211213` as `image:`. Note that this currently only supports the 64-bit version of Raspbian OS.
 
 - It's good to set the ENV var `FETCH_WORKERS` to a low value like 2 or 3, because maybe having 10 sessions of chrome open might be a bit too heavy on your rPi
+
+## Microsoft Windows
+
+@todo - fill this in
+
 
 ## There's a few things left todo
 
