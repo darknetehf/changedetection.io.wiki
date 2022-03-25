@@ -29,7 +29,7 @@ You should see the user-interface
 ![image](https://user-images.githubusercontent.com/275001/159666210-6a8878d0-edaf-46a9-8aeb-35a394929688.png)
 
 
-## WebDriver / Javascript / Chrome support
+# WebDriver / Javascript / Chrome support
 
 See here https://github.com/dgtlmoon/changedetection.io/wiki/Fetching-pages-with-WebDriver#microsoft-windows
 
