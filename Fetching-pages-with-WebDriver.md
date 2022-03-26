@@ -35,6 +35,8 @@ docker run -d \
 
 Then visit `/settings` and `[Fetching]` tab and enable the WebDriver/Chrome option
 
+![image](https://user-images.githubusercontent.com/275001/160246012-a9e886fd-d1ff-4038-9598-231cebb5d930.png)
+
 The URL for the WebDriver interface is set with the `WEBDRIVER_URL` environment variable (`http://browser-chrome:4444/wd/hub` by default)
 
 
