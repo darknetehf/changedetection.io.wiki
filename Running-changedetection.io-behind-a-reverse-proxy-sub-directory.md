@@ -53,7 +53,7 @@ server {
         proxy_pass http://changedetection-app:5000/;
         proxy_set_header Host "localhost";
         proxy_set_header X-Forwarded-Prefix /app;
-        proxy_set_header X-Forwarded-Proto $schema;
+        proxy_set_header X-Forwarded-Proto $scheme;
     }
 }
 ```
