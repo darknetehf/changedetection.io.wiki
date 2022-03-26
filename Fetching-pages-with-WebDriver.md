@@ -50,6 +50,8 @@ Known to work with RaspberryPi-4 Use the `seleniarm/standalone-chromium:4.0.0-20
 
 ## Microsoft Windows
 
+You need to install WebDriver/ChromeDriver for Chrome, this will "listen" for instructions from your changedetection.py and drive the browser to fetch the results.
+
 Tested with Chrome version 99.0
 
 1. Install Chrome Web Browser https://www.google.com/chrome/
