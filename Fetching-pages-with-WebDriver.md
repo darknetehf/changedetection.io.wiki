@@ -26,7 +26,7 @@ docker run -d \
   --name changedetectionio \
   --restart unless-stopped \
   --link selenium \
-  -p 5001:5000 \
+  -p 5000:5000 \
   -e WEBDRIVER_URL="http://selenium:4444/wd/hub" \
   -v datastore-volume:/datastore \
   dgtlmoon/changedetection.io
