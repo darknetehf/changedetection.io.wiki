@@ -15,10 +15,6 @@ We are pleased to announce that we offer a paid subscription service, you can si
 
 Go here for more information https://lemonade.changedetection.io/start
 
-## Minimum requirements
-
-It depends entirely on what you're doing, a couple of checks using the standard HTTP fetcher then a 1Gb instance with 1 CPU core is enough, but for many websites with lots of JavaScript, you might find slightly more CPU+memory is helpful.
-
 ## Example - Notify when Tesla Model-Y goes on-sale
 
 You want to be the first to get your hands on a Model Y Tesla, they don't offer a newsletter or direct notification, so you can setup a watch and Discord or Twilio notification
