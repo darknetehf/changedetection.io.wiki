@@ -60,5 +60,5 @@ Here you can use email or any one of 70+ notification services, in this example 
 
 
 
-
+**Now just press `save`**
 
