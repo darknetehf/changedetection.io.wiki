@@ -15,7 +15,6 @@ We are pleased to announce that we offer a [paid subscription service](https://l
 
 You will receive a private URL and password login - many people don't have time to setup a local installation and for those people - this is an excellent solution. 
 
-The subscription offers unlimited watches and checks for half the price of any other provider - and you are supporting this project :)
 
 Go here for more information https://lemonade.changedetection.io/start
 
