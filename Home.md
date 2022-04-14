@@ -60,5 +60,7 @@ Here you can use email or any one of 70+ notification services, in this example 
 
 
 
-**Now just press `save`**
+**Now just press `save`**, If the text 'Order Now' appears on the Tesla website, you will receive a notification that the car is now in-stock and ready to order.
+
+You could also leave out the "order now" filter just to be sure you capture all changes and don't miss anything (maybe they label the button something else)
 
