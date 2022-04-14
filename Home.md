@@ -15,7 +15,7 @@ We are pleased to announce that we offer a paid subscription service, you can si
 
 Go here for more information https://lemonade.changedetection.io/start
 
-## Example - Notify when Tesla Model-Y goes on-sale
+## Example - get a notification when Tesla Model-Y goes on-sale
 
 You want to be the first to get your hands on a Model Y Tesla, they don't offer a newsletter or direct notification, so you can setup a watch and Discord or Twilio notification
 
