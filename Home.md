@@ -12,7 +12,7 @@ It depends entirely on what you're doing, a couple of checks using the standard 
 
 ### Subscription
 
-We are pleased to announce that we offer a paid subscrition service, you can simply sign up and we will automatically take care of the rest - many people don't have time to setup a local installation and for those people - this is an excellent solution
+We are pleased to announce that we offer a paid subscrition service, you can simply sign up and we will automatically take care of the rest - many people don't have time to setup a local installation and for those people - this is an excellent solution. The subscription offers unlimited watches and checks for half the price of any other provider - and you are supporting this project :)
 
 Go here for more information https://lemonade.changedetection.io/start
 
