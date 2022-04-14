@@ -15,11 +15,11 @@ We are pleased to announce that we offer a paid subscription service, you can si
 
 Go here for more information https://lemonade.changedetection.io/start
 
-# Example - get a notification when Tesla Model-Y goes on-sale
+# Example - Nnotification when Tesla Model-Y goes on-sale
 
 You want to be the first to get your hands on a Model Y Tesla, they don't offer a newsletter or direct notification, so you can setup a watch and Discord or Twilio notification
 
-It is _rumoured_ that they place a button labelled "order now" on their page, so we will be placing a trigger for that text to appear.
+It is rumoured that they place a button labelled "order now" on their page, so we will be placing a trigger for that text to appear.
 
 **Add the link**
 
@@ -40,10 +40,12 @@ This will block any notification until the text appears somewhere in the website
 
 Click on _"Filters & Triggers"_ tab, scroll to the bottom
 
+Add `Order Now` and/or `Order` on a new line
+
 ![Model Y - edit](https://lemonade.changedetection.io/assets/examples/tesla/step3-filter.png)
 
 
-** Configure the notification **
+**Configure the notification**
 
 Here you can use email or any one of 70+ notification services, in this example we add a Twilio service link
 
