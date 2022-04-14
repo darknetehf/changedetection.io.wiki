@@ -10,4 +10,9 @@ In the media..
 
 It depends entirely on what you're doing, a couple of checks using the standard HTTP fetcher then a 1Gb instance with 1 CPU core is enough, but for hundreds of checks, or checks that are going to use the webdriver plugin for javascript support, then it depends on how heavy you think having many chrome instances is going to be on that system
 
-You may consider getting a hosted instance from us at https://lemonade.changedetection.io/start
+### Subscription
+
+We are pleased to announce that we offer a paid subscrition service, you can simply sign up and we will automatically take care of the rest - many people don't have time to setup a local installation and for those people - this is an excellent solution
+
+Go here for more information https://lemonade.changedetection.io/start
+
