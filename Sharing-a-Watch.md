@@ -22,7 +22,7 @@ Copy/Click-to-copy the 'shared link' at the top of the page
 ![Example shared link](https://lemonade.changedetection.io/assets/examples/docs/tesla-reddit-shared-example.png)
 
 
-## Step 3: Your friends/colleagues add the link as a new 'watch' and get all filters/triggered ready to go
+## Step 3: Your friends/colleagues add the link as a new 'watch' and get all filters/triggers/url/configuration ready to go
 
 All filters are now automatically included - such as CSS filters, text triggers etc.
 
