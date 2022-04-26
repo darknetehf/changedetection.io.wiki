@@ -8,7 +8,7 @@ When someone adds your "shared watch" link to their changedetection.io installat
 
 
 
-## Step 1: Get the 'shared link'
+## Step 1: Generate the 'shared link'
 
 Simply click the blue 'share' icon ![](https://raw.githubusercontent.com/dgtlmoon/changedetection.io/588809f52a784fc66bc811b8675be45cb0ec2728/changedetectionio/static/images/spread.svg) next to the URL.
 
