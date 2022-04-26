@@ -2,7 +2,11 @@ You can now share a watch by generating a special "shared watch" link.
 
 When someone adds your "shared watch" link to their changedetection.io installation, all the metadata associated (filters, etc) will be automatically included.
 
-A great use-case is for sharing a link with colleagues, friends, people on Reddit
+**_By simply sharing this link, and using it as a new 'watch' other people do not need to configure the URL/filters/triggers/etc, they are added automatically._**
+
+**_A fantastic use-case is for sharing a link with colleagues, friends, people on Reddit and other platforms_**
+
+
 
 ## Step 1: Get the 'shared link'
 
