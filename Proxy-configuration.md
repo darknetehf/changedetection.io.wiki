@@ -34,5 +34,5 @@ Set your system environment variables according to what is supported, if there i
 | webdriver_socksPassword      |                 |                |
 | webdriver_socksVersion       |                 |                |
 
-
+`playwright_proxy_server` is in the format `http://...` https://playwright.dev/docs/network#http-proxy
 
