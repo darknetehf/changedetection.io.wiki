@@ -11,24 +11,28 @@ docker run -d --restart always -e HTTPS_PROXY="socks5h://10.10.1.10:1080" -p "12
 
 With `docker-compose`, see the `Proxy support example` in <a href="https://github.com/dgtlmoon/changedetection.io/blob/master/docker-compose.yml">docker-compose.yml</a>.
 
-For more information see https://docs.python-requests.org/en/master/user/advanced/#proxies
 
-This proxy support also extends to the notifications https://github.com/caronc/apprise/issues/387#issuecomment-841718867
+## Available Proxy Configurations
 
-## WebDriver requests
+Set your system environment variables according to what is supported, if there is no supported type for that requester/fetcher then unfortunately it will not support it (for example, Playwright does not have a FTP proxy setting)
 
-WebDriver requires a separate/different environmental variables configuration, they are named
+**`HTTP_PROXY`** and **`HTTPS_PROXY`** also applies to the notifications https://github.com/caronc/apprise/issues/387#issuecomment-841718867, Windows uses lower-case `http_proxy`/`https_proxy`
 
-```
-webdriver_proxyType
-webdriver_ftpProxy
-webdriver_httpProxy
-webdriver_noProxy
-webdriver_proxyAutoconfigUrl
-webdriver_sslProxy
-webdriver_autodetect
-webdriver_socksProxy
-webdriver_socksUsername
-webdriver_socksPassword
-webdriver_socksVersion
-```
+### Table of available env var
+
+| WebDriver                    | Playwright | Requests/Plain |
+| -------------                | --------------- | -------------- |
+| HTTPS_PROXY                  | HTTPS_PROXY     | HTTPS_PROXY    |   
+| HTTP_PROXY                   | HTTP_PROXY      | HTTP_PROXY     |
+| webdriver_proxyType          |                 |                |
+| webdriver_noProxy            |                 |                |
+| webdriver_proxyAutoconfigUrl |                 |                |
+| webdriver_autodetect         |                 |                |
+| webdriver_ftpsProxy          |                 |                |
+| webdriver_socksProxy         |                 |                |
+| webdriver_socksUsername      |                 |                |
+| webdriver_socksPassword      |                 |                |
+| webdriver_socksVersion       |                 |                |
+
+
+
