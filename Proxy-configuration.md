@@ -22,8 +22,8 @@ Set your system environment variables according to what is supported, if there i
 
 | WebDriver                    | Playwright | Requests/Plain |
 | -------------                | --------------- | -------------- |
-| HTTPS_PROXY                  | HTTPS_PROXY     | HTTPS_PROXY    |   
-| HTTP_PROXY                   | HTTP_PROXY      | HTTP_PROXY     |
+| HTTPS_PROXY / webdriver_sslProxy                 | HTTPS_PROXY / playwright_proxy_server     | HTTPS_PROXY    |   
+| HTTP_PROXY  / webdriver_httpProxy                  | HTTP_PROXY / playwright_proxy_server      | HTTP_PROXY     |
 | webdriver_proxyType          |                 |                |
 | webdriver_noProxy            |                 |                |
 | webdriver_proxyAutoconfigUrl |                 |                |
