@@ -36,3 +36,20 @@ Set your system environment variables according to what is supported, if there i
 
 `playwright_proxy_server` is in the format `http://...` https://playwright.dev/docs/network#http-proxy
 
+## Proxy List support
+
+Overrides the system proxy, allowing you to choose between different proxies for the requests
+
+add a file called `proxies.txt` to your data-directory that looks like
+```
+http://10.8.0.1:3128, nice one USA default
+http://10.8.0.2:3128, my other one
+```
+
+or just simply
+```
+http://10.8.0.1:3128
+http://10.8.0.2:3128
+```
+
+You will then get a list of proxies that you can choose from for each watch, or a system default
