@@ -25,7 +25,7 @@ docker run -d \
   selenium/standalone-chrome-debug:3.141.59
 
 docker run -d \
-  --name changedetectionio \
+  --name changedetection.io \
   --restart unless-stopped \
   --link selenium \
   -p 5000:5000 \
