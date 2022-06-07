@@ -1,1 +1,1 @@
-changedetection.io - best and simplest open-source web site change detection and monitoring with notifications!
+[changedetection.io](https://changedetection.io) - the best and simplest open-source web site change detection and monitoring with notifications!
