@@ -31,3 +31,20 @@ docker run -d --name browserless \
 ## Pip install based
  @todo
 
+## Playwright memory leak
+
+There seems to be some memory leak in playwright https://github.com/microsoft/playwright/issues/6319 , as yet there does not seem to be a solution, this can easily consume 200Mb->several gigabytes, restarting the service seems to be very fast and so far the best way to mitigate this
+
+Crontab every x minutes..
+
+```
+#!/bin/bash
+# the docker container should restart this
+# Check if >240Mb
+ps  -C 'python ./changedetection.py -d /datastore' u|grep -v PID|awk '$6 > 240000 {print $2};'|while read pid
+do
+
+  kill -9 $pid
+done
+
+```
