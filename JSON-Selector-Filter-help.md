@@ -31,3 +31,5 @@ Try `json:$[?(@.status==3)]`
 `json:$.address[?(@.use="work")]` works
 
 `json:$.address.[?(@.use="work")]` does not work/validate
+
+see https://github.com/dgtlmoon/changedetection.io/discussions/711
