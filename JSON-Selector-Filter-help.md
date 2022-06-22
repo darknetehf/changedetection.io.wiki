@@ -26,7 +26,8 @@ Some ideas, if you want to select where a value is set to something
 Try `json:$[?(@.status==3)]`
 
 
-Compatibility with other JSON filters
+### Compatibility with other JSON filters
 
 `json:$.address[?(@.use="work")]` works
-`json:$.address.[?(@.use="work")]` doesn't
+
+`json:$.address.[?(@.use="work")]` does not work/validate
