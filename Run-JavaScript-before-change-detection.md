@@ -17,6 +17,13 @@ document.querySelector("input[name=homesearch]").value="cause and effect";
 document.querySelector("input[name=startsearch]").click();
 ```
 
+### Login to some portal with username and password
+```
+document.querySelector("input[name=username]").value="big-john";
+document.querySelector("input[name=password]").value="secret";
+document.querySelector("input[type=submit]").click();
+```
+
 ### Perform a Google Search
 
 ```
