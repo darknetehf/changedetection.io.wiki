@@ -1,4 +1,4 @@
-You can run JavaScript _before_ performing change detection, this is handy for filling in fields, clicking buttons and other actions
+You can run JavaScript _before_ performing change detection and filters/triggers, this is handy for filling in fields, clicking buttons and other actions
 
 Under Watch Settings > `Request` > `Execute JavaScript before change detection`
 
