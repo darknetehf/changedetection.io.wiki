@@ -4,7 +4,7 @@ Under Watch Settings > `Request` > `Execute JavaScript before change detection`
 
 Available in 0.39.17
 
-Requires Playwright driver enabled, or is included in paid subscriptions
+Requires [Playwright driver enabled](https://github.com/dgtlmoon/changedetection.io/wiki/Playwright-content-fetcher), or is included in [the paid subscriptions](https://lemonade.changedetection.io/start)
 
 ## Examples:
 
