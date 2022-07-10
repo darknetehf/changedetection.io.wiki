@@ -4,7 +4,7 @@ Under Watch Settings > `Request` > `Execute JavaScript before change detection`
 
 Available in 0.39.17
 
-This is best used with the Chrome Playwright driver.
+Requires PLaywright driver enabled, or is included in paid subscriptions
 
 ## Examples:
 
