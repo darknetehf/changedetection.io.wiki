@@ -10,7 +10,7 @@ Requires [Playwright driver enabled](https://github.com/dgtlmoon/changedetection
 
 ### Fill in the search box and click submit
 
-At http://www.quotationspage.com/random.php ( or add this shared watch https://changedetection.io/share/qvQ8NFFxQsMa )
+At http://www.quotationspage.com/random.php ( shared watch import link https://changedetection.io/share/qvQ8NFFxQsMa )
 
 ```
 document.querySelector("input[name=homesearch]").value="cause and effect";
@@ -29,4 +29,11 @@ document.querySelector("input[type=submit]").click();
 ```
 document.querySelector("input[type=text]").value="stripes on a tiger never fade";
 document.querySelector("input[value='Google Search']").click();
+```
+
+### Accept cookie alert info
+https://edition.cnn.com ( shared watch import link https://changedetection.io/share/-ANRwLTBCNMa )
+
+```
+document.getElementById('onetrust-accept-btn-handler').click();
 ```
