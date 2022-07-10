@@ -2,7 +2,7 @@ You can run JavaScript _before_ performing change detection, this is handy for f
 
 This is best used with the Chrome Playwright driver.
 
-**Example**:
+## Examples:
 
 ### Fill in the search box and click submit
 
