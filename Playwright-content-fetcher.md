@@ -10,7 +10,8 @@ Set the environment variable `PLAYWRIGHT_DRIVER_URL` to `ws://127.0.0.1:3000`
 In docker-compose.yml uncomment these lines
 ```
 environment:
-        - PLAYWRIGHT_DRIVER_URL=ws://playwright-chrome:3000/
+        - PLAYWRIGHT_DRIVER_URL=ws://playwright-chrome:3000&stealth=1&--disable-web-security=true
+
 
 playwright-chrome:
         hostname: playwright-chrome
