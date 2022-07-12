@@ -4,7 +4,7 @@ You can fetch pages using the excellent and very fast Playwright backend  https:
 
 See docker-compose.yml for more examples
 
-Set the environment variable `PLAYWRIGHT_DRIVER_URL` to `ws://127.0.0.1:3000`
+Set the environment variable `PLAYWRIGHT_DRIVER_URL` to `ws://127.0.0.1:3000&stealth=1&--disable-web-security=true`
 
 ## Docker Compose based
 In docker-compose.yml uncomment these lines
