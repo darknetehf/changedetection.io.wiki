@@ -1,5 +1,11 @@
 Here is the place to share your watch list with the community.
 
+# Technology
+
+|site|date added|[shared url](https://github.com/dgtlmoon/changedetection.io/wiki/Sharing-a-Watch)|comment|
+|----|----------|----------|-------|
+|[Github changedetection community watch list](https://github.com/dgtlmoon/changedetection.io/wiki/Community-watch-list)|2022-07-30|[github](https://changedetection.io/share/X6acmml4VZUa)|watch for new content added to this page|
+
 # Gaming
 
 |site|date added|[shared url](https://github.com/dgtlmoon/changedetection.io/wiki/Sharing-a-Watch)|comment|
