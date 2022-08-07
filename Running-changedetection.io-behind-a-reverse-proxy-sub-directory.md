@@ -5,7 +5,7 @@ Without this, the application will not listen to the following variables
 ```
  proxy_set_header Host "localhost";
  proxy_set_header X-Forwarded-Prefix /app;
- proxy_set_header X-Forwarded-Proto $schema;
+ proxy_set_header X-Forwarded-Proto $scheme;
 ```
 
 Easiest example is to create an extra docker-compose YML file and run it with the shipped version
