@@ -10,7 +10,7 @@ Here is the place to share your watch list with the community.
 
 |site|date added|[shared url](https://github.com/dgtlmoon/changedetection.io/wiki/Sharing-a-Watch)|comment|
 |----|----------|----------|-------|
-|[epic](https://store.epicgames.com/en-US/free-games)|2022-07-30|[epic games](https://changedetection.io/share/CV9sDWPgFPsa)|watch for free games on epicgames.com|
+|[epic](https://store.epicgames.com/en-US/free-games)|2022-07-30|[epic games](https://changedetection.io/share/6zVK-ip6Kc0a)|watch for free games on epicgames.com|
 
 # Country specific
 
