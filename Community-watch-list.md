@@ -11,7 +11,8 @@ Here is the place to share your watch list with the community.
 |site|date added|[shared url](https://github.com/dgtlmoon/changedetection.io/wiki/Sharing-a-Watch)|comment|
 |----|----------|----------|-------|
 |[Epic](https://store.epicgames.com/en-US/free-games)|2022-07-30|[epic games](https://changedetection.io/share/6zVK-ip6Kc0a)|Watch for free games on epicgames.com|
-|[Path of Exile Official Announcements](https://www.pathofexile.com/forum/view-forum/news)|2022-08-28|https://changedetection.io/share/z80xs6AtcjIa|Watch for official announcements on the forum from the Path of Exile developers.|
+|[Path of Exile Official Announcements](https://www.pathofexile.com/forum/view-forum/news)|2022-08-28|https://changedetection.io/share/ApXNQuwRJqwa|Watch for official announcements on the forum from the Path of Exile developers. Filters on the post title css class.|
+|[Final Fantasy XIV Official Announcements](https://na.finalfantasyxiv.com/lodestone/topics/)|2022-08-28|https://changedetection.io/share/J0evuN4GzuIa|Watch for official announcements on the website from the Final Fantasy XIV developers. Filters on the post title css class and uses a spoofed User Agent to avoid browser compatibility warnings.|
 
 # Country specific
 
