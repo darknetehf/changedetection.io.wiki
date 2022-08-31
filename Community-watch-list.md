@@ -5,6 +5,7 @@ Here is the place to share your watch list with the community.
 |site|date added|[shared url](https://github.com/dgtlmoon/changedetection.io/wiki/Sharing-a-Watch)|comment|
 |----|----------|----------|-------|
 |[Github changedetection community watch list](https://github.com/dgtlmoon/changedetection.io/wiki/Community-watch-list)|2022-07-30|[github](https://changedetection.io/share/X6acmml4VZUa)|watch for new content added to this page|
+|OpenHAB Version Check|2022-09-01}|https://changedetection.io/share/s7pF37JSDSca|Version check for latest stable OpenHAB release|
 
 # Gaming
 
