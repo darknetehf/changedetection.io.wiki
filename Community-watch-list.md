@@ -6,6 +6,13 @@ Here is the place to share your watch list with the community.
 |----|----------|----------|-------|
 |[Github changedetection community watch list](https://github.com/dgtlmoon/changedetection.io/wiki/Community-watch-list)|2022-07-30|[github](https://changedetection.io/share/X6acmml4VZUa)|watch for new content added to this page|
 |[OpenHAB Version Check](https://www.openhab.org/download/)|2022-09-01|[OpenHAB](https://changedetection.io/share/s7pF37JSDSca)|Version check for latest stable OpenHAB release|
+|[iOS Version Check](https://support.apple.com/en-us/HT201222/)|2022-09-01|[iOS](https://changedetection.io/share/Uk7aoaRs3qEa)|Version check for latest iOS release|
+|[K8s Version Check](https://github.com/kubernetes/kubernetes/releases)|2022-09-01|[Kubernetes](https://changedetection.io/share/IHMFvxBH0Gka)|Version check for latest K8s release|
+|[ASUS MB Firmware Version Check](https://rog.asus.com/motherboards/rog-strix/rog-strix-x570-e-gaming-wifi-ii-model/helpdesk_bios/)|2022-09-01|[AUSU FW](https://changedetection.io/share/VObvUQZtKREa)|Version check for latest firmware release for ASUS MB - with cookie accept|
+|[3D Printer Firmware Version Check](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/releases)|2022-09-01|[Knutwurst](https://changedetection.io/share/lwCdGTbRXFIa)|Version check for latest firmware release for 3D printer|
+|[Unriad Stable Release](https://wiki.unraid.net/Manual/Release_Notes)|2022-09-01|[Unraid](https://changedetection.io/share/IJ_7hGWsnHMa)|Version check for latest stable Unraid software|
+|[Amazon Item Stock](https://www.amazon.com/Lock-Classic-Airtight-Container-HPL889/dp/B001CMUOBK)|2022-09-01|[Amazon](https://changedetection.io/share/mabPR85EPAMa)|Check when item is in/out of stock|
+|[Check NUC Firmware Version](https://www.intel.com/content/www/us/en/download/16873)|2022-09-01|[Intel](https://changedetection.io/share/xoAaEY1940Ia)|Version check for latest NUC firmware release|
 
 # Gaming
 
