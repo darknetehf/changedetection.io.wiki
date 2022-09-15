@@ -40,16 +40,20 @@ Set your system environment variables according to what is supported, if there i
 
 Overrides the system proxy, allowing you to choose between different proxies for the requests
 
-add a file called `proxies.txt` to your data-directory that looks like
+add a file called `proxies.json` to your data-directory that looks like
+
 ```
-http://10.8.0.1:3128, nice one USA default
-http://10.8.0.2:3128, my other one
+{
+  "usa-1": {
+    "label": "USA",
+    "url": "http://10.8.0.3:3128"
+  },
+  "usa-2": {
+    "label": "USA #2  (5 minute recheck)",
+    "url": "http://some-proxy-provider.io",
+    "reuse_time_minimum": 300
+  }
+}
 ```
 
-or just simply
-```
-http://10.8.0.1:3128
-http://10.8.0.2:3128
-```
-
-You will then get a list of proxies that you can choose from for each watch, or a system default
+`reuse_time_minimum` can be used to control seconds between calls to that proxy, in the case of using a paid proxy, it can help to control costs.
