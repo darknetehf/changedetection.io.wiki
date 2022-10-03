@@ -32,6 +32,8 @@ document.querySelector("input[value='Google Search']").click();
 ```
 #### Accept or Reject cookie/data
 
+Basically just search for the `<span>` containing `Reject all` and click it
+
 ```
 document.evaluate("//span[contains(., 'Reject all')]", document, null, XPathResult.ANY_TYPE, null ).iterateNext().click();
 ```
