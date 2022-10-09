@@ -68,3 +68,5 @@ Now just press `save`, If the text 'Order Now' appears on the Tesla website, you
 
 You could also leave out the "order now" filter just to be sure you capture all changes and don't miss anything (maybe they label the button something else)
 
+Want to fetch from different countries/IPs ? Check out our BrightData integration https://github.com/dgtlmoon/changedetection.io/wiki/Proxy-configuration#brightdata-proxy-support
+
