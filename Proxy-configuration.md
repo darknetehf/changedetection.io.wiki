@@ -11,6 +11,41 @@ docker run -d --restart always -e HTTPS_PROXY="socks5h://10.10.1.10:1080" -p "12
 
 With `docker-compose`, see the `Proxy support example` in <a href="https://github.com/dgtlmoon/changedetection.io/blob/master/docker-compose.yml">docker-compose.yml</a>.
 
+## BrightData Proxy support
+
+[BrightData](https://brightdata.grsm.io/n0r16zf7eivq) integrates very well with ChangeDetection.io for proxy support, you can configure ChangeDetection.io to use a single global proxy (via `HTTPS_PROXY` and `HTTP_PROXY` environmental variables)
+
+Or you can use [`proxies.json` proxy list support](#proxy-list-support)  so you can choose different locations for each watch.
+
+Once registered you can simply copy past the access URL's from the API integrations page https://brightdata.com/cp/api_example?example=python into the `proxies.json` 
+
+Please support us by using this link https://brightdata.grsm.io/n0r16zf7eivq when signing up with BrightData,.
+
+BrightData offer many possibilities, from cheap Data-Centre zones to more reliable "Residential" IPs that aren't detected as robots so easily.
+
+Example `proxies.json` from BrightData's "Data-Centre" zone, this file should live in your data directory (via the `-d ` option), these will be used for both HTTP and HTTPS traffic.
+
+```json
+{
+  "europe-germany": {
+    "label": "Europe / Germany",
+    "url": "http://lum-customer-XXXXXXX-zone-data_center-country-de:PPPPPPPPP@zproxy.lum-superproxy.io:22225"
+  },
+  "usa-2": {
+    "label": "USA",
+    "url": "http://lum-customer-XXXXXXX-zone-data_center-country-us:PPPPPPPPP@zproxy.lum-superproxy.io:22225"
+  },
+  "australia": {
+    "label": "Australia",
+    "url": "http://lum-customer-XXXXXXX-zone-data_center-country-au:PPPPPPPPP@zproxy.lum-superproxy.io:22225"
+  }
+}
+```
+
+![Proxy Example](https://github.com/dgtlmoon/changedetection.io/raw/master/docs/proxy-example.jpg)
+
+
+
 
 ## Available Proxy Configurations
 
@@ -37,6 +72,8 @@ Set your system environment variables according to what is supported, if there i
 `playwright_proxy_server` is in the format `http://...` https://playwright.dev/docs/network#http-proxy
 
 ## Proxy List support
+
+From `v0.39.20`, previous versions was just a list `proxies.txt` of endpoints.
 
 Overrides the system proxy, allowing you to choose between different proxies for the requests
 
