@@ -21,7 +21,7 @@ Once registered you can simply copy past the access URL's from the API integrati
 
 Please support us by using this link https://brightdata.grsm.io/n0r16zf7eivq when signing up with BrightData,.
 
-BrightData offer many possibilities, from cheap Data-Centre zones to more reliable "Residential" IPs that aren't detected as robots so easily.
+BrightData offer many possibilities, from affordable Data-Centre zones to more reliable "Residential" IPs that aren't detected as robots so easily.
 
 Example `proxies.json` from BrightData's "Data-Centre" zone, this file should live in your data directory (via the `-d ` option), these will be used for both HTTP and HTTPS traffic.
 
