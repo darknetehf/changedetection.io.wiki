@@ -13,7 +13,9 @@ With `docker-compose`, see the `Proxy support example` in <a href="https://githu
 
 ## BrightData Proxy support
 
-[BrightData](https://brightdata.grsm.io/n0r16zf7eivq) integrates very well with ChangeDetection.io for proxy support, you can configure ChangeDetection.io to use a single global proxy (via `HTTPS_PROXY` and `HTTP_PROXY` environmental variables)
+[BrightData](https://brightdata.grsm.io/n0r16zf7eivq) integrates very well with ChangeDetection.io for proxy support, use it to fetch from different locations and servers instead of your own IP address.
+
+You can configure ChangeDetection.io to use a single global proxy (via `HTTPS_PROXY` and `HTTP_PROXY` environmental variables)
 
 Or you can use [`proxies.json` proxy list support](#proxy-list-support)  so you can choose different locations for each watch.
 
