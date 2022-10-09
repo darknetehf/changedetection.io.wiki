@@ -34,17 +34,17 @@ It is rumoured that they place a button labelled "order now" on their page, so w
 
 **Add the link**
 
-![Model Y - get notification](https://lemonade.changedetection.io/assets/examples/tesla/step-1.png)
+![Model Y - get notification](https://changedetection.io/docs/assets/examples/tesla/step-1.png)
 
 **Configure the watch, add the trigger text "order now" as a trigger/filter**
 
 This will block any notification until the text appears somewhere in the website
 
-![Model Y - edit](https://lemonade.changedetection.io/assets/examples/tesla/step-2-edit.png)
+![Model Y - edit](https://changedetection.io/docs/assets/examples/tesla/step-2-edit.png)
 
 **Set the 're-check time' to 1 minute**
 
-![Model Y - check time](https://lemonade.changedetection.io/assets/examples/tesla/step-2-checktime.png)
+![Model Y - check time](https://changedetection.io/docs/assets/examples/tesla/step-2-checktime.png)
 
 
 **Set the "order now" trigger text**
@@ -53,14 +53,14 @@ Click on _"Filters & Triggers"_ tab, scroll to the bottom
 
 Add `Order Now` and/or `Order` on a new line
 
-![Model Y - edit](https://lemonade.changedetection.io/assets/examples/tesla/step3-filter.png)
+![Model Y - edit](https://changedetection.io/docs/assets/examples/tesla/step3-filter.png)
 
 
 **Configure the notification**
 
 Here you can use email or any one of 70+ notification services, in this example we add a Twilio service link
 
-![Model Y - check time](https://lemonade.changedetection.io/assets/examples/tesla/step-4-notification.png)
+![Model Y - check time](https://changedetection.io/docs/assets/examples/tesla/step-4-notification.png)
 
 
 
