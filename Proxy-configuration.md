@@ -81,7 +81,7 @@ Overrides the system proxy, allowing you to choose between different proxies for
 
 add a file called `proxies.json` to your data-directory that looks like
 
-```
+```json
 {
   "usa-1": {
     "label": "USA",
