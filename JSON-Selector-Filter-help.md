@@ -1,4 +1,4 @@
-changedetection.io supports processing JSON information in a filter, so you can extract/monitor only the information that's important to you.
+changedetection.io supports processing JSON information in a filter, so you can extract/monitor only the information that's important to you - for example when you just want a notification when a particular part of a JSON feed changes.
 
 This is achieved by using either a `json:` or `jq:` filter in the "Filter" settings of a watch.
 
