@@ -49,7 +49,7 @@ One big advantage of `jq` is that you can use logic in your JSON filter, such as
 The example below adds the price in dollars to each item in the JSON data, and then filters to only show items that are greater than 10.
 
 #### Sample input data from API
-```
+```json
 {
     "items": [
         {
