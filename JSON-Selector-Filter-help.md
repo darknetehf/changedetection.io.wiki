@@ -1,4 +1,4 @@
-# JSON (jsonpath) filter `json:...`
+# JSONPath filter `json:...`
 
 To just indent a response, for better diffs, use `json:$`.
 
@@ -38,8 +38,15 @@ see https://github.com/dgtlmoon/changedetection.io/discussions/711
 
 # JQ filter (`jq:...`)
 
+For more complex parsing, filtering, and modifying of JSON data, jq is recommended due to the built-in operators and functions. Refer to the [documentation](https://stedolan.github.io/jq/manual/) for more specifc information on jq.
 
-- The example below adds the price in dollars to each item in the JSON data, and then filters to only show items that are greater than 10.
+Notes:
+- `jq` must be added manually separately from the installation of changedetection.io (simply run `pip3 install jq`)
+- `jq` is not available on Windows or must be manually compiled (No "wheel" package available on pypi)
+
+One big advantage of `jq` is that you can use logic in your JSON filter, such as filters to only show items that have a value greater than/less than etc.
+
+The example below adds the price in dollars to each item in the JSON data, and then filters to only show items that are greater than 10.
 
 #### Sample input data from API
 ```
