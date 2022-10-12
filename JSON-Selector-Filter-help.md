@@ -1,3 +1,8 @@
+changedetection.io supports processing JSON information in a filter, so you can extract/monitor only the information that's important to you.
+
+This is achieved by using either a `json:` or `jq:` filter in the "Filter" settings of a watch.
+
+
 # JSONPath filter `json:...`
 
 To just indent a response, for better diffs, use `json:$`.
@@ -68,7 +73,7 @@ The example below adds the price in dollars to each item in the JSON data, and t
 }
 ```
 
-#### Sample jq
+#### Sample jq filter
 `jq:.items[] | . + { "priceInDollars": (.priceInCents / 100) } | select(.priceInDollars > 10)`
 
 #### Sample output data
