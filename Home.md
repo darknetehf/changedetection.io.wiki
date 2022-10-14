@@ -9,6 +9,8 @@ In the media..
 - Hear about us over at the SelfHosted Podcast https://selfhosted.show/60?t=777
 - We featured on YC news https://news.ycombinator.com/item?id=29779618
 
+Fetch pages using a real Chrome browser instance https://github.com/dgtlmoon/changedetection.io/wiki/Playwright-content-fetcher
+
 ## Subscription service
 
 We are pleased to announce that we offer a [paid subscription service](https://lemonade.changedetection.io/start) for just $6.99/month with _**unlimited checks and watches**_ (_and _**half**_ the price of any other provider!_).
