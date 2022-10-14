@@ -1,7 +1,6 @@
 # Fetching content using Playwright
 
-You can fetch pages using the excellent and very fast Playwright backend  https://docs.browserless.io/docs/docker-quickstart.html
-This works almost identically to Puppeteer which is a bit better known.
+You can configure changedetection.io to fetch pages using the excellent and very fast Playwright backend  https://docs.browserless.io/docs/docker-quickstart.html
 
 See docker-compose.yml for more examples
 
