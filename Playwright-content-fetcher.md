@@ -1,6 +1,6 @@
 # Fetching content using Playwright
 
-You can configure changedetection.io to fetch pages using the excellent and very fast Playwright backend  https://docs.browserless.io/docs/docker-quickstart.html
+You can configure changedetection.io to fetch pages using the excellent and very fast Playwright backend  https://docs.browserless.io/docs/docker-quickstart.html (otherwise it will fetch using a plain non-JS built in browser)
 
 See docker-compose.yml for more examples
 
