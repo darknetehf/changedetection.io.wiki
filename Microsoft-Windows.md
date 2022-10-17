@@ -8,7 +8,7 @@ https://www.python.org/downloads/windows/ always use the official latest stable 
 
 Choose the "Windows Installer" package
 
-Last tested with 3.10.8
+Last tested with Python 3.10.8
 
 **2. Install changedetection.io using the pip3 command**
 
