@@ -6,6 +6,10 @@ You can run the app as a Docker container (using `docker-compose`), a Pip instal
 
 https://www.python.org/downloads/windows/ always use the official latest stable release (tested with 3.10), this installer comes with "Pip" the package manager, which will make the rest easy.
 
+Choose the "Windows Installer" package
+
+Last tested with 3.10.8
+
 **2. Install changedetection.io using the pip3 command**
 
 Open a command box (`cmd` command from the start-bar) and then `pip3 install changedetection.io`
