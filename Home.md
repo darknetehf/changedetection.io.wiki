@@ -11,6 +11,8 @@ In the media..
 
 Fetch pages using a real Chrome browser https://github.com/dgtlmoon/changedetection.io/wiki/Playwright-content-fetcher
 
+[Windows installation instructions](https://github.com/dgtlmoon/changedetection.io/wiki/Microsoft-Windows)
+
 ## Subscription service
 
 We are pleased to announce that we offer a [paid subscription service](https://lemonade.changedetection.io/start) for just $6.99/month with _**unlimited checks and watches**_ (_and _**half**_ the price of any other provider!_).
