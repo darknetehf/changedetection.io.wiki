@@ -1,6 +1,6 @@
 @todo update
 
-Sometimes you need to insert the current date
+Sometimes you need to insert the current date, this can be done following the _Jinja2_ template syntax, you can also use any other Jinja2 syntax (for example, if the day is a tuesday, then insert the word "foobar" or something)
 
 ```
 https://changedetection.io/test.txt?date={% now 'Europe/Berlin', '%d' %}.{% now 'Europe/Berlin', '%m' %}.{% now 'Europe/Berlin', '%Y' %}
