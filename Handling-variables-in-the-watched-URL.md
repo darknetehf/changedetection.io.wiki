@@ -11,3 +11,5 @@ Would request (according to the `Europe/Berlin`) timezone
 ```
 https://changedetection.io/test.txt?date=24.10.2022
 ```
+
+List of accepted timezones https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
