@@ -9,5 +9,5 @@ https://changedetection.io/test.txt?date={% now 'Europe/Berlin', '%d' %}.{% now 
 Would request (according to the `Europe/Berlin`) timezone
 
 ```
-https://changedetection.io/test.txt?date=/test.txt?date=24.10.2022
+https://changedetection.io/test.txt?date=24.10.2022
 ```
