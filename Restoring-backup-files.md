@@ -15,7 +15,7 @@ docker run -v datastore-volume:/datastore -v $BACKUP_PATH:/backup.zip python:3.8
 
 then restart
 
-    docker restart changedetection.io
+    docker restart changedetection
 
 
 
