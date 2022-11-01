@@ -2,7 +2,7 @@
 Important first is to stop the changedetection.io instance, as it will be monitoring and writing to the disk.
 
 
-    docker kill changedetection.io
+    docker kill changedetection
 
 Change the path in `BACKUP_PATH` to be the FULL path to the export backup backup Zip file
 
