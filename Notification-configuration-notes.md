@@ -33,3 +33,7 @@ For more help - see the Apprise email info https://github.com/caronc/apprise/wik
 ## JSON
 
 Use the `jsons://` notification type and simply set the body in the "Notification body"
+
+## GET/PLAIN API 
+
+See https://github.com/caronc/apprise/wiki/Notify_Custom_JSON#get-parameter-manipulation for the special syntax
