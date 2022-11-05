@@ -75,9 +75,9 @@ Set your system environment variables according to what is supported, if there i
 
 ## Proxy List support
 
-From `v0.39.20`, previous versions was just a list `proxies.txt` of endpoints.
+From `v0.39.20`, (previous versions was just a text file list `proxies.txt` of endpoints.) you should use a JSON file to describe the proxies.
 
-Overrides the system proxy, allowing you to choose between different proxies for the requests
+This overrides the system proxy, allowing you to choose between different proxies for the requests
 
 add a file called `proxies.json` to your data-directory that looks like
 
