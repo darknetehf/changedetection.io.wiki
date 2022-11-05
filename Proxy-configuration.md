@@ -11,6 +11,36 @@ docker run -d --restart always -e HTTPS_PROXY="socks5h://10.10.1.10:1080" -p "12
 
 With `docker-compose`, see the `Proxy support example` in <a href="https://github.com/dgtlmoon/changedetection.io/blob/master/docker-compose.yml">docker-compose.yml</a>.
 
+## Proxy List support
+
+From `v0.39.20`, (previous versions was just a text file list `proxies.txt` of endpoints.) you should use a JSON file to describe the proxies.
+
+This overrides the system proxy, allowing you to choose between different proxies for the requests
+
+add a file called `proxies.json` to your data-directory that looks like
+
+```json
+{
+  "none": {
+    "label": "No proxy thanks"
+  },
+  "usa-1": {
+    "label": "USA",
+    "url": "http://10.8.0.3:3128"
+  },
+  "usa-2": {
+    "label": "USA #2  (5 minute recheck)",
+    "url": "http://some-proxy-provider.io",
+    "reuse_time_minimum": 300
+  }
+}
+```
+
+Not including `url` means that you can choose this config to skip using a proxy
+
+`reuse_time_minimum` can be used to control seconds between calls to that proxy, in the case of using a paid proxy, it can help to control costs.
+
+
 ## BrightData Proxy support
 
 [BrightData](https://brightdata.grsm.io/n0r16zf7eivq) integrates very well with ChangeDetection.io for proxy support, use it to fetch from different locations and servers instead of your own IP address.
@@ -47,9 +77,7 @@ Example `proxies.json` from BrightData's "Data-Centre" zone, this file should li
 ![Proxy Example](https://github.com/dgtlmoon/changedetection.io/raw/master/docs/proxy-example.jpg)
 
 
-
-
-## Available Proxy Configurations
+## Available System Proxy Configurations
 
 Set your system environment variables according to what is supported, if there is no supported type for that requester/fetcher then unfortunately it will not support it (for example, Playwright does not have a FTP proxy setting)
 
@@ -72,32 +100,3 @@ Set your system environment variables according to what is supported, if there i
 | webdriver_socksVersion       |                 |                |
 
 `playwright_proxy_server` is in the format `http://...` https://playwright.dev/docs/network#http-proxy
-
-## Proxy List support
-
-From `v0.39.20`, (previous versions was just a text file list `proxies.txt` of endpoints.) you should use a JSON file to describe the proxies.
-
-This overrides the system proxy, allowing you to choose between different proxies for the requests
-
-add a file called `proxies.json` to your data-directory that looks like
-
-```json
-{
-  "none": {
-    "label": "No proxy thanks"
-  },
-  "usa-1": {
-    "label": "USA",
-    "url": "http://10.8.0.3:3128"
-  },
-  "usa-2": {
-    "label": "USA #2  (5 minute recheck)",
-    "url": "http://some-proxy-provider.io",
-    "reuse_time_minimum": 300
-  }
-}
-```
-
-Not including `url` means that you can choose this config to skip using a proxy
-
-`reuse_time_minimum` can be used to control seconds between calls to that proxy, in the case of using a paid proxy, it can help to control costs.
