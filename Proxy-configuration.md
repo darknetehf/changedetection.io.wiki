@@ -83,6 +83,9 @@ add a file called `proxies.json` to your data-directory that looks like
 
 ```json
 {
+  "none": {
+    "label": "No proxy thanks"
+  },
   "usa-1": {
     "label": "USA",
     "url": "http://10.8.0.3:3128"
@@ -94,5 +97,7 @@ add a file called `proxies.json` to your data-directory that looks like
   }
 }
 ```
+
+Not including `url` means that you can choose this config to skip using a proxy
 
 `reuse_time_minimum` can be used to control seconds between calls to that proxy, in the case of using a paid proxy, it can help to control costs.
