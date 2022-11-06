@@ -82,7 +82,8 @@ var scrollInterval = setInterval(function() {
         // waiting for possible extension (autoload) of the page
         notChangedStepsCount++;
     }
-}, 50);```
+}, 50);
+```
 
 "**CSS/JSON/XPATH Filter**" to `.shop-sku-list-item` (to just extract the product prices and price+description)
 
