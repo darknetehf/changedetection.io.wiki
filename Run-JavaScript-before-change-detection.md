@@ -55,7 +55,7 @@ Or set these
 
 **"Execute JavaScript before change detection"**
 (If you get the country flag/location  request)
-```
+```javascript
 setInterval(function(){
     document.evaluate("//div[@lang='en']//a[@class='us-link']", document, null, XPathResult.ANY_TYPE, null ).iterateNext().click();
 },1000);
@@ -64,7 +64,7 @@ setInterval(function(){
 "**CSS/JSON/XPATH Filter**" to `.shop-sku-list-item` (to just extract the product prices and price+description)
 
 "**Remove Elements**" (optional, to cut down noise) to 
-```
+```css
 .image-link
 .embedded-badge
 .variation-info
