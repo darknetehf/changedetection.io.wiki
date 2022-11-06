@@ -61,9 +61,9 @@ setInterval(function(){
 },1000);
 ```
 
-**CSS/JSON/XPATH Filter** to `.shop-sku-list-item`
+"**CSS/JSON/XPATH Filter**" to `.shop-sku-list-item`
 
-**Remove Elements** (optional, to cut down noise) to 
+"**Remove Elements**" (optional, to cut down noise) to 
 ```
 .image-link
 .embedded-badge
