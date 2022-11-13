@@ -41,6 +41,8 @@ Try `json:$[?(@.status==3)]`
 
 see https://github.com/dgtlmoon/changedetection.io/discussions/711
 
+`&&` filter may not work in JSONPath but will work with other libraries https://github.com/dgtlmoon/changedetection.io/issues/1116
+
 # JQ filter (`jq:...`)
 
 For more complex parsing, filtering, and modifying of JSON data, jq is recommended due to the built-in operators and functions. Refer to the [documentation](https://stedolan.github.io/jq/manual/) for more specifc information on jq.
