@@ -41,7 +41,7 @@ Try `json:$[?(@.status==3)]`
 
 see https://github.com/dgtlmoon/changedetection.io/discussions/711
 
-`&&` filter may not work in JSONPath but will work with other libraries https://github.com/dgtlmoon/changedetection.io/issues/1116
+'AND' (`&&`) opreator may not work in JSONPath but will work with other libraries See https://github.com/dgtlmoon/changedetection.io/issues/1116#issuecomment-1312479052 for a workaround using JQ
 
 # JQ filter (`jq:...`)
 
