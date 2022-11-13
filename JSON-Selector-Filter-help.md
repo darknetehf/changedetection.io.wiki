@@ -33,15 +33,14 @@ Some ideas, if you want to select where a value is set to something
 Try `json:$[?(@.status==3)]`
 
 
-### "Filter" compatibility with other JSON selector libraries
+## "Filter" compatibility with other JSON selector libraries
 
 `json:$.address[?(@.use="work")]` works
+`json:$.address.[?(@.use="work")]` does not work/validate, see https://github.com/dgtlmoon/changedetection.io/discussions/711
 
-`json:$.address.[?(@.use="work")]` does not work/validate
 
-see https://github.com/dgtlmoon/changedetection.io/discussions/711
+'AND' (`&&`) operator may not work in JSONPath but will work with other libraries, see https://github.com/dgtlmoon/changedetection.io/issues/1116#issuecomment-1312479052 for a workaround using JQ
 
-'AND' (`&&`) operator may not work in JSONPath but will work with other libraries See https://github.com/dgtlmoon/changedetection.io/issues/1116#issuecomment-1312479052 for a workaround using JQ
 
 # JQ filter (`jq:...`)
 
