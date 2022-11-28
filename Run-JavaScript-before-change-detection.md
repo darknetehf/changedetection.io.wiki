@@ -1,6 +1,6 @@
 You can run JavaScript _before_ performing change detection and filters/triggers.
 
-If you need to fill in fields, click boxes, accept cookies etc, please use the **Browser Steps** interface tab
+If you need to fill in fields, click boxes, accept cookies etc, please use the **[Browser Steps](https://github.com/dgtlmoon/changedetection.io/wiki/Browser-Steps)** interface tab
 
 
 
