@@ -6,4 +6,6 @@ This runs _before_ Visual Selector to prepare the steps leading up to change det
 
 The first step can take a little time to load because of the various backend processes required to spin up the browser, so please be patient :)
 
+The steps are replayed each time the website is checked
+
 It requires Playwright to be connected
