@@ -15,7 +15,7 @@ Fetch pages using a real Chrome browser https://github.com/dgtlmoon/changedetect
 
 ## Subscription service
 
-We are pleased to announce that we offer a [paid subscription service](https://lemonade.changedetection.io/start) for just $6.99/month with _**unlimited checks and watches**_ (_and _**half**_ the price of any other provider!_).
+We are pleased to announce that we offer a [paid subscription service](https://lemonade.changedetection.io/start) for just $6.99/month with _**unlimited checks and watches**_ (_and _**half**_ the price of any other provider!_) with **one** chrome browser included!.
 
 You will receive a private URL and password login - many people don't have time to setup a local installation and for those people - this is an excellent solution. 
 
