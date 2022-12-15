@@ -40,12 +40,14 @@ Crontab every x minutes..
 
 ```
 #!/bin/bash
-# the docker container should restart this
-# Check if >240Mb
+# Check if >240Mb and kill
+# @todo - you need to find a way to restart :)
 ps  -C 'python ./changedetection.py -d /datastore' u|grep -v PID|awk '$6 > 240000 {print $2};'|while read pid
 do
 
   kill -9 $pid
+  # add your restart line here
+  # or use docker restart changedetection.io
 done
 
 ```
