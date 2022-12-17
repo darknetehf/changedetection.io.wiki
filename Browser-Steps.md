@@ -8,4 +8,4 @@ The first step can take a little time to load because of the various backend pro
 
 The steps are replayed each time the website is checked
 
-It requires Playwright to be connected
+It requires Playwright to be connected , read https://github.com/dgtlmoon/changedetection.io/wiki/Playwright-content-fetcher
