@@ -16,19 +16,7 @@ In apache it looks like this:
 ```
 Your docker compose file should have:
 ```yaml
-services:
-    changedetection:
-      image: ghcr.io/dgtlmoon/changedetection.io
-      container_name: changedetection
-      hostname: changedetection
-      volumes:
-        - changedetection-data:/datastore
-      ports:
-        - 5000:5000
-      restart: unless-stopped
 environment:
       USE_X_SETTINGS=1
-volumes:
-  changedetection-data:
 ```
 Along with whatever changes you would make
