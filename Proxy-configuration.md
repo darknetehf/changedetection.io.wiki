@@ -22,7 +22,7 @@ add a file called `proxies.json` to your data-directory that looks like
 ```json
 {
   "none": {
-    "label": "No proxy thanks"
+    "label": "No proxy - Direct"
   },
   "usa-1": {
     "label": "USA",
