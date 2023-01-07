@@ -13,7 +13,7 @@ With `docker-compose`, see the `Proxy support example` in <a href="https://githu
 
 ## Proxy List support
 
-From `v0.39.20`, (previous versions was just a text file list `proxies.txt` of endpoints.) you should use a JSON file to describe the proxies.
+From `v0.39.20` onwards, (previous versions was just a text file list `proxies.txt` of endpoints.) you should use a JSON file to describe the proxies - **`proxies.json`** in your datastore directory.
 
 This overrides the system proxy, allowing you to choose between different proxies for the requests
 
@@ -25,12 +25,12 @@ add a file called `proxies.json` to your data-directory that looks like
     "label": "No proxy - Direct"
   },
   "usa-1": {
-    "label": "USA",
-    "url": "http://10.8.0.3:3128"
+    "label": "BrightData USA",
+    "url": "http://lum-customer-uuuuuuuu-zone-data_center-country-us:ppppppp@zproxy.lum-superproxy.io:22225/",
   },
   "usa-2": {
-    "label": "USA #2  (5 minute recheck)",
-    "url": "http://some-proxy-provider.io",
+    "label": "BrightData USA (5 minute recheck limit)",
+    "url": "http://lum-customer-uuuuuuuu-zone-data_center-country-us:ppppppp@zproxy.lum-superproxy.io:22225/",
     "reuse_time_minimum": 300
   }
 }
