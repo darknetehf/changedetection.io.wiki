@@ -37,3 +37,6 @@ You can specify other commands like `-d` (different storage path for the data) a
 
 If the pages are using JavaScript you will need to drive a chrome browser via changedetection.io - See here https://github.com/dgtlmoon/changedetection.io/wiki/Fetching-pages-with-WebDriver#microsoft-windows---running-chromedriver-natively-without-docker
 
+### Upgrading
+
+Simply run `pip3 install -U changedetection.io`
