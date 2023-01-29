@@ -8,6 +8,7 @@ In the media..
 
 - Hear about us over at the SelfHosted Podcast https://selfhosted.show/60?t=777
 - We featured on YC news https://news.ycombinator.com/item?id=29779618
+- We also featured on opensource.com https://opensource.com/article/22/9/changedetection-io-open-source-website-changes
 
 Fetch pages using a real Chrome browser https://github.com/dgtlmoon/changedetection.io/wiki/Playwright-content-fetcher
 
