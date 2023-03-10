@@ -5,10 +5,12 @@ In some cases, an addition might get detected as a change. So, in the notificati
 
 Example1:
 
+
 ![capture](https://user-images.githubusercontent.com/15993751/224436980-24a461fb-f296-493f-85c5-f3bb1b1f9694.PNG)
 In that example, Version 1.19.2-4.5.5 was removed from the page and Version 1.19.2-4.5.6 was added to the page. These lines are displayed in a table with the most recent one on the top. This caused the new lines to be detected as a change instead of an addition.
 
 Example2:
+
 
 ![capture](https://user-images.githubusercontent.com/15993751/224439981-506836b0-a0ec-4b17-ace6-0139ebed979f.PNG)
 In that example, the lines are also in a table with the most recent one on top. In the previous snapshot, the table was populated with the lines starting with `(changed)`. In the current snapshot, the table only has a single entry which is the lines starting with (into). Yet in the notification, the removed lines start with `(changed)` and the new lines start with `(into)`.
