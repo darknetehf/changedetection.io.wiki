@@ -1,7 +1,7 @@
 What decides if a line is an addition, or a change, or a removal? The python diff() algorithm and how it perceives each change.
 It will not always provide consistent results. 
 
-In some cases, an addition might get detected as a change. So, in the notifications, lines that start with `(into)` might actually be new additions, and lines that start with `(changed)` might actually be lines that were removed from the page. 
+In some cases, an addition or deletion might get detected as a change. So, in the notifications, lines that start with `(into)` might actually be new additions, and lines that start with `(changed)` might actually be lines that were removed from the page. 
 
 Example1:
 
