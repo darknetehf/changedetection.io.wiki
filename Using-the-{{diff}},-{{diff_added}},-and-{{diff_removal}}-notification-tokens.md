@@ -13,7 +13,7 @@ Example2:
 
 
 ![capture](https://user-images.githubusercontent.com/15993751/224439981-506836b0-a0ec-4b17-ace6-0139ebed979f.PNG)
-In that example, the lines are also in a table with the most recent one on top. In the previous snapshot, the table was populated with the lines starting with `(changed)`. In the current snapshot, the table only has a single entry which is the lines starting with (into). Yet in the notification, the removed lines start with `(changed)` and the new lines start with `(into)`.
+In that example, the lines are also in a table with the most recent one on top. In the previous snapshot, the table was populated with the lines starting with `(changed)`. In the current snapshot, the table only has a single entry which is the lines starting with `(into)`. Yet in the notification, the removed lines start with `(changed)` and the new lines start with `(into)`.
 
 
 Lines that start with `(changed)` or `(into)` may also refer to lines that were already on the page that simply moved to a different place on the page.
