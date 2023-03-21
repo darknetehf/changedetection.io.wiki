@@ -12,14 +12,12 @@ When someone adds your "shared watch" link to their changedetection.io installat
 
 Simply click the blue 'share' icon ![](https://raw.githubusercontent.com/dgtlmoon/changedetection.io/588809f52a784fc66bc811b8675be45cb0ec2728/changedetectionio/static/images/spread.svg) next to the URL.
 
-![Example shared link](https://lemonade.changedetection.io/assets/examples/docs/shared-link-ui.png)
-
-Copy/Click-to-copy the 'shared link' at the top of the page
+Once the page reloads, Use the Copy/Click-to-copy the 'shared link' at the top of the page
 
 
 ## Step 2: Spread the link around
 
-![Example shared link](https://lemonade.changedetection.io/assets/examples/docs/tesla-reddit-shared-example.png)
+![Example shared link](https://lemonade.changedetection.io/assets/examples/docs/tesla-reddit-shared-example.png) - https://changedetection.io/share/<id>
 
 
 ## Step 3: Your friends/colleagues add the link as a new 'watch' and get all filters/triggers/url/configuration ready to go
