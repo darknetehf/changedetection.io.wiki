@@ -28,3 +28,8 @@ if you have
 filter: `//h3/parent::a//@href`
 
 
+# Select all img "src" tag only with xPath filter
+
+```
+//img//@src
+```
