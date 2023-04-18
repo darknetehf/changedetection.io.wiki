@@ -12,7 +12,7 @@ Filter out the whitespace around the likes/shares counter  `Ignore Text` = `/\s{
 
 ## Weather
 
-Get a notification when your local weather condition changes.
+Get a notification when your local weather conditions change.
 
 Paste: https://wttr.in/?format=%C
 
