@@ -1,3 +1,5 @@
+
+
 ## Twitter
 
 _**Requires Chrome webdriver enabled**_
@@ -38,5 +40,15 @@ Get a notification when a Twitch channel goes online or offline
 Paste: 
 
 * Watch channel name IGN: https://decapi.me/twitch/uptime?channel=IGN
+
+Click [Watch]
+
+## Youtube new video notification
+
+Get a notification when a youtube channel drops a new video
+
+Paste: 
+
+* Watch channel name NPR: https://decapi.me/youtube/latest_video?user=NPR
 
 Click [Watch]
