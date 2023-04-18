@@ -14,7 +14,10 @@ Filter out the whitespace around the likes/shares counter  `Ignore Text` = `/\s{
 
 Get a notification when your local weather conditions change.
 
-Paste: https://wttr.in/?format=%C
+Paste: 
+* guesses location: https://wttr.in/?format=%C
+* airport code 'muc' for Munich: https://wttr.in/muc?format=%C
+* airport code 'sea' for Seattle: https://wttr.in/sea?format=%C
 
 Click [Watch]
 
