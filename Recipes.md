@@ -45,10 +45,10 @@ Click [Watch]
 
 ## Youtube new video notification
 
-Get a notification when a youtube channel drops a new video
+Get a notification when a youtube user drops a new video
 
 Paste: 
 
-* Watch channel name NPR: https://decapi.me/youtube/latest_video?user=NPR
+* Watch user name NPR: https://decapi.me/youtube/latest_video?user=NPR
 
 Click [Watch]
