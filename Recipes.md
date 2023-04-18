@@ -10,10 +10,18 @@ Grab only the tweets `CSS/JSON/XPATH Filter` = `article`
 
 Filter out the whitespace around the likes/shares counter  `Ignore Text` = `/\s{3,}\d/`
 
-## Weather
+## Weather Conditions
 
 Get a notification when your local weather conditions change.
 
 Paste: https://wttr.in/?format=%C
+
+Click [Watch]
+
+## IP Watch
+
+Get a notification when your IP changes
+
+Paste: http://ipinfo.io/ip
 
 Click [Watch]
