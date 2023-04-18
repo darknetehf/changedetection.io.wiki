@@ -30,3 +30,13 @@ Get a notification when your IP changes
 Paste: http://ipinfo.io/ip
 
 Click [Watch]
+
+## Twitch channel goes online/offline
+
+Get a notification when a Twitch channel goes online or offline
+
+Paste: 
+
+* Watch channel name IGN: https://decapi.me/twitch/uptime?channel=IGN
+
+Click [Watch]
