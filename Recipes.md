@@ -18,6 +18,8 @@ Paste: https://wttr.in/?format=%C
 
 Click [Watch]
 
+(See https://github.com/chubin/wttr.in for in-depth options)
+
 ## IP Watch
 
 Get a notification when your IP changes
