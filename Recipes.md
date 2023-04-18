@@ -17,7 +17,7 @@ Get a notification when weather conditions change.
 Paste: 
 * guesses location: https://wttr.in/?format=%C
 * airport code 'muc' for Munich: https://wttr.in/muc?format=%C
-* airport code 'sea' for Seattle: https://wttr.in/sea?format=%C
+* city name for Minot, North Dakota. USA: https://wttr.in/minot?format=%C
 
 Click [Watch]
 
