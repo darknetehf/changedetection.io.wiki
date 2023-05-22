@@ -2,6 +2,8 @@
 
 The text-files are related to your main datastore directory
 
+All of the options below work with Plaintext, Playwright/Browserless and possibly selenium (untested)
+
 The text-file for headers so far is a simple flat text file, if you are using Docker you can mount this into your container with the `-v` command `-v /local/path/headers.txt:/datastore/headers.txt`
 
 ```
