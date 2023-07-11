@@ -52,7 +52,7 @@ python3 -m pip install playwright
 
 Clone this git repo to a folder of your choice (eg. /opt/)
 ```
-git clone [https://github.com/browserless/chrome /opt/browserless](https://github.com/browserless/chrome%20/opt/browserless)
+git clone https://github.com/browserless/chrome /opt/browserless
 ```
 
 cd into folder git cloned into then run
