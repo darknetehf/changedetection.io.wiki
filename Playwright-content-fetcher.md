@@ -137,3 +137,22 @@ do
 done
 
 ```
+
+### If you followed the Pip install guide:
+
+Create a file named `restart-changedetection.sh` with your favorite text editor, copy/paste (and edit if you need to) the script, save it to any folder you want (eg. /opt) and chmod it to 755:
+```
+#!/bin/bash
+# Check if >240Mb, kill and restart the service
+ps -C changedetection u|grep -v PID|awk '$6 > 240000 {print $2};'|while read pid
+do
+  kill -9 $pid
+  systemctl start changedetection.service
+done
+```
+
+Use crontab to run it every few minutes; run `crontab -e`, add something like the following code to a new line on the bottom and save:
+```
+*/5 * * * * /opt/restart-changedetection.sh >/dev/null 2>&1
+```
+The upper code makes the script run every 5th minute of the hour (eg. 02:10, 02:15, 02:20...) and doesn't show any output.
