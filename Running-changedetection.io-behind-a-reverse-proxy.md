@@ -99,3 +99,10 @@ yoursite.com {
     }
 }
 ```
+
+Using Caddy v2 and a subdomain, the configuration is simply 
+```
+changedetection.yoursite.com {
+    reverse_proxy localhost:5000
+}
+```
