@@ -8,6 +8,8 @@ or from your `docker-compose.yml` recipe.
 
 The `BASE_URL` setting can also be overridden in the Settings page.
 
-**NOTE**: The `BASE_URL` setting has nothing todo with setting the correct domain/path base links in the changedetection.io installation, this should be handled via a reverse proxy, please see https://github.com/dgtlmoon/changedetection.io/wiki/Running-changedetection.io-behind-a-reverse-proxy-sub-directory
+**NOTE**: The `BASE_URL` setting has nothing todo with setting the correct domain/path base links in the changedetection.io installation, this should be handled via a reverse proxy, please see https://github.com/dgtlmoon/changedetection.io/wiki/Running-changedetection.io-behind-a-reverse-proxy
+
+However if BASE_URL is not set, the RSS will use the default webservers path to build the RSS index of links
 
 Don't forget to include the `:port` number 
