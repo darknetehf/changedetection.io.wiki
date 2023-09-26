@@ -27,51 +27,8 @@ Go here for more information https://changedetection.io
 
 ***
 
-# Examples
+# Examples and Real World use cases
 
-Some nice example usage
+Check out the [check out the changedetection.io tutorials "use-case" section](https://changedetection.io/topic/use-case)
 
-## Notification when Tesla Model-Y goes on-sale
-
-You want to be the first to get your hands on a Model Y Tesla, they don't offer a newsletter or direct notification, so you can setup a watch and Discord or Twilio notification
-
-It is rumoured that they place a button labelled "order now" on their page, so we will be placing a trigger for that text to appear.
-
-**Add the link**
-
-![Model Y - get notification](https://changedetection.io/docs/assets/examples/tesla/step-1.png)
-
-**Configure the watch, add the trigger text "order now" as a trigger/filter**
-
-This will block any notification until the text appears somewhere in the website
-
-![Model Y - edit](https://changedetection.io/docs/assets/examples/tesla/step-2-edit.png)
-
-**Set the 're-check time' to 1 minute**
-
-![Model Y - check time](https://changedetection.io/docs/assets/examples/tesla/step-2-checktime.png)
-
-
-**Set the "order now" trigger text**
-
-Click on _"Filters & Triggers"_ tab, scroll to the bottom
-
-Add `Order Now` and/or `Order` on a new line
-
-![Model Y - edit](https://changedetection.io/docs/assets/examples/tesla/step3-filter.png)
-
-
-**Configure the notification**
-
-Here you can use email or any one of 70+ notification services, in this example we add a Twilio service link
-
-![Model Y - check time](https://changedetection.io/docs/assets/examples/tesla/step-4-notification.png)
-
-
-
-Now just press `save`, If the text 'Order Now' appears on the Tesla website, you will receive a notification that the Model Y is now in-stock and ready to order.
-
-You could also leave out the "order now" filter just to be sure you capture all changes and don't miss anything (maybe they label the button something else)
-
-Want to fetch from different countries/IPs ? Check out our BrightData integration https://github.com/dgtlmoon/changedetection.io/wiki/Proxy-configuration#brightdata-proxy-support
 
