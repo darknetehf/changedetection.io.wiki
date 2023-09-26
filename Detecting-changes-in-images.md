@@ -19,5 +19,5 @@ The source at https://example.com is
 </HTML>
 ```
 
-By specifying `source:https://example.com` and a filter of `#wrapper`, you will get a notification when the website changes "november-calendar.jpg" to "december-calendar.jpg"
+By specifying `source:https://example.com` as the Watch URL and a filter of `#wrapper`, you will get a notification when the website changes "november-calendar.jpg" to "december-calendar.jpg"
 
