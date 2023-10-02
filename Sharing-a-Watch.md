@@ -17,14 +17,11 @@ Once the page reloads, Use the Copy/Click-to-copy the 'shared link' at the top o
 
 ## Step 2: Spread the link around
 
-![Example shared link](https://lemonade.changedetection.io/assets/examples/docs/tesla-reddit-shared-example.png) - https://changedetection.io/share/<id>
-
+Example shared link ![](https://raw.githubusercontent.com/dgtlmoon/changedetection.io/588809f52a784fc66bc811b8675be45cb0ec2728/changedetectionio/static/images/spread.svg)[https://changedetection.io/share/] (https://changedetection.io/api/share-url?uuid=c000000-0000-0000-0000-0000000000) 
 
 ## Step 3: Your friends/colleagues add the link as a new 'watch' and get all filters/triggers/url/configuration ready to go
 
 All filters are now automatically included - such as CSS filters, text triggers etc.
-
-![Example shared link](https://lemonade.changedetection.io/assets/examples/docs/insert-shared-link.png)
 
 
 
