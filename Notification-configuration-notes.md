@@ -28,6 +28,7 @@ mailto://john@mail.mycompany.com/?to=steve@gmail.com
 For more help - see the Apprise email info https://github.com/caronc/apprise/wiki/Notify_email
 
 ## POST/POSTS
+version (0.45.8.2+)
 
 You can create arbitrary HTTP POST notifications using `post://` or `posts://` (SSL).
 To include a header - like for example if you need an authentication header, it needs to be added to the URL as `&+custom-header=hello`
