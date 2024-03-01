@@ -66,4 +66,4 @@ Tested with Chrome version 99.0
 6. Don't forget to enable chrome fetching for those sites that require Javascript, or any site you prefer to fetch via your Chrome, the user interface should show "`http://localhost:9515`" if you set the environmental variable correctly.
 ![image](https://user-images.githubusercontent.com/275001/160232926-70fee16f-634b-42cd-86c3-0ffaa5a0aa22.png)
 
-
+You're not meant to access this with your browser, this is only for your changedetection install to communicate to chromedriver with
