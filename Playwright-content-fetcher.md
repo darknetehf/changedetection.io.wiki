@@ -7,20 +7,8 @@ _The official hosted version also comes with 1 preconfigured Chrome browser (and
 
 See docker-compose.yml for more examples
 
-Set the environment variable `PLAYWRIGHT_DRIVER_URL` to `ws://127.0.0.1:3000/?stealth=1&--disable-web-security=true`
-
 ## Docker Compose based
-In docker-compose.yml uncomment these lines
-```
-environment:
-        - PLAYWRIGHT_DRIVER_URL=ws://playwright-chrome:3000/?stealth=1&--disable-web-security=true
-
-
-playwright-chrome:
-        hostname: playwright-chrome
-        image: browserless/chrome
-        restart: unless-stopped
-```
+In docker-compose.yml uncomment `PLAYWRIGHT_DRIVER_URL` under `environment`, and the `playwright-chrome` section under `services`.
 
 ## Docker based
 
