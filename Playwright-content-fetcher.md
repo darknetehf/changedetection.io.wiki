@@ -17,7 +17,7 @@ docker run -d --name browserless \
    -e "DEFAULT_LAUNCH_ARGS=[\"--window-size=1920,1080\"]" \
    --rm  -p 3000:3000 \
    --shm-size="2g" \
-  browserless/chrome:1.53-chrome-stable
+  dgtlmoon/sockpuppetbrowser:latest
 ```
 
 ## Pip install based
