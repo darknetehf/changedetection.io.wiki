@@ -1,6 +1,6 @@
 # Fetching content using Playwright
 
-You can configure changedetection.io to fetch pages using the excellent and very fast Playwright backend  https://docs.browserless.io/docs/docker-quickstart.html (otherwise it will fetch using a plain non-JS built in browser)
+You can configure changedetection.io to fetch pages using the excellent and very fast Playwright backend  https://docs.browserless.io/docker/docker-quickstart (otherwise it will fetch using a plain non-JS built in browser)
 
 _The official hosted version also comes with 1 preconfigured Chrome browser (and you can add more!) see https://changedetection.io_
 
