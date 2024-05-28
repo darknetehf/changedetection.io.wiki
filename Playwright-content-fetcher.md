@@ -141,6 +141,6 @@ done
 
 Use crontab to run it every few minutes; run `crontab -e`, add something like the following code to a new line on the bottom and save:
 ```
-5 * * * * /opt/restart-changedetection.sh >/dev/null 2>&1
+*/5 * * * * /opt/restart-changedetection.sh >/dev/null 2>&1
 ```
 The upper code makes the script run every 5th minute of the hour (eg. 02:10, 02:15, 02:20...) and doesn't show any output.
