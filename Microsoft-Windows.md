@@ -15,21 +15,25 @@ Be sure the "associate .py files with Python" option is selected
 
 
 
-Last tested with Python 3.10.8
+Last tested with Python 3.12.4
 
-**2. Install changedetection.io using the pip3 command**
+**2. Install setuptools using the pip3 command**
+
+Open a command box (`cmd` command from the start-bar) and then `pip3 install setuptools` (this is required as of Python 3.12, as `distutils` is no longer shipped with Python 3.12, it has been depreciated since Python 3.10)
+
+**3. Install changedetection.io using the pip3 command**
 
 Open a command box (`cmd` command from the start-bar) and then `pip3 install changedetection.io`
 
 ![image](https://user-images.githubusercontent.com/275001/159663552-bcd3392a-18c4-46ab-98ad-12ae2e81020b.png)
 
-**3. Start changedetection.io from the command line**
+**4. Start changedetection.io from the command line**
 
 Simply run `changedetection.py`
 
 ![image](https://user-images.githubusercontent.com/275001/159664229-76e5fabc-d033-4536-8411-809a54071434.png)
 
-**4. Visit your installation**
+**5. Visit your installation**
 
 Now visit http://127.0.0.1:5000
 
