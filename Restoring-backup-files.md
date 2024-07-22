@@ -19,7 +19,7 @@ then restart
 NOTE: If you are running on a Windows machine using Powershell 7 it does not allow the 'export' command above.
 Instead you can put the path to your backup file directly in the docker run command as follows:
 
-docker run -v changedetectionio_changedetection-data:/datastore -v _**c:\YourBackupPath\changedetection-backup-20240719151543.zip**_:/backup.zip python:3.8-slim bash -c "apt-get update && apt-get install unzip -y; unzip -o /backup.zip -d /datastore"
+`docker run -v changedetectionio_changedetection-data:/datastore -v _**c:\YourBackupPath\changedetection-backup-20240719151543.zip**_:/backup.zip python:3.8-slim bash -c "apt-get update && apt-get install unzip -y; unzip -o /backup.zip -d /datastore"`
 
 
 
