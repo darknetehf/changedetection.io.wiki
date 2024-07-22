@@ -16,7 +16,7 @@ then restart
     docker restart changedetection
 
 
-NOTE: If you are running on a Windows machine using Powershell 7 it does not allow the 'export' command above.
+NOTE: If you are running on a Windows machine using PowerShell you will not be able to use the 'export' command above.
 Instead you can put the path to your backup file directly in the docker run command as follows, replacing
 c:\YourBackupPath\changedetection-backup-20240719151543.zip with the path to your file.
 
