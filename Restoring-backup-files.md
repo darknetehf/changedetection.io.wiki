@@ -16,11 +16,12 @@ then restart
     docker restart changedetection
 
 
-NOTE: If you are running on a Windows machine using PowerShell you will not be able to use the 'export' command above.
-Instead you can put the path to your backup file directly in the docker run command as follows, replacing
-c:\YourBackupPath\changedetection-backup-20240719151543.zip with the path to your file.
+NOTE: To run with Windows PowerShell:
+```
+$Env:BACKUP_PATH="C:\path\to\your\backup\changedetection-backup-1616751572.zip"
 
-`docker run -v changedetectionio_changedetection-data:/datastore -v c:\YourBackupPath\changedetection-backup-20240719151543.zip:/backup.zip python:3.8-slim bash -c "apt-get update && apt-get install unzip -y; unzip -o /backup.zip -d /datastore"`
+docker run -v changedetectionio_changedetection-data:/datastore -v ${Env:BACKUP_PATH}:/backup.zip python:3.8-slim bash -c "apt-get update && apt-get install unzip -y; unzip -o /backup.zip -d /datastore"
+```
 
 
 
