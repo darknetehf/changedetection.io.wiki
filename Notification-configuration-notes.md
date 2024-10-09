@@ -48,7 +48,7 @@ This is for doing an actual HTTP webform style subsmission.
 
 ## JSON style POST / PUT requests
 
-If you have a JSON style notification you want to send, do **not** use `json://` _(it does not do what you think it does)_, use `post://`, `posts://`, `put://` or `puts://` etc
+If you have a JSON style notification you want to send, do **not** use `json://` _(it [does not do what you think it does](https://github.com/caronc/apprise/wiki/Notify_Custom_JSON))_, use **`post://`**, **`posts://`**, **`put://`** or **`puts://`** etc
 
 When the notification fires the application will attempt to check if there is a valid JSON document, if there is, it will automatically append the `Content-type: application/json; charset=utf-8` HTTP header
 
