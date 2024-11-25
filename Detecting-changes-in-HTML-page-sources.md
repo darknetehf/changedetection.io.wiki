@@ -8,3 +8,5 @@ For example, the HTML response of web shops like https://www.campuspoint.de cont
 * In the Request tab, choose the "Basic fast Plaintext/HTTP Client" fetch method
 * Choose a suitable trigger in the Filters & Triggers tab, for example the regex-based "Extract text" one.
   * Example: use `/"product_count":(\d+)/i` to check when campuspoint.de adds new models of a certain laptop series to their inventory.
+
+more at https://changedetection.io/tutorial/source-code-monitor-how-get-alerts-changes-html-source-code
