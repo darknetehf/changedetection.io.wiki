@@ -100,3 +100,49 @@ Set your system environment variables according to what is supported, if there i
 | webdriver_socksVersion       |                 |                |
 
 `playwright_proxy_server` is in the format `http://...` https://playwright.dev/docs/network#http-proxy
+
+## Tor support
+
+Tor websites (“hidden services”) use .onion addresses, that are outside the global domain name system (DNS), and only accessible through the Tor network.
+Technically, it is still possible to reach those sites via a Tor proxy. 
+
+### Create proxy list
+
+Create file `proxies.json` along these lines:
+
+```json
+{
+  "tor-socks5h": {
+    "label": "Tor gateway - socks5h",
+    "url": "socks5h://tor-gateway:9050"
+  },
+  "tor-socks5": {
+    "label": "Tor gateway - socks5",
+    "url": "socks5://tor-gateway:9050"
+  }
+}
+```
+
+This assumes that you have a Tor proxy named tor-gateway available. This could be a virtual machine or container inside your local network.
+
+### Create Tor proxy as Docker container
+
+In order to create your own Tor proxy the following service definition can be added to your docker compose solution.
+The hostname directive has to match what you defined `proxies.json`.
+
+```
+  tor:
+    image: zydou/tor:latest
+    container_name: tor-gateway
+    hostname: tor-gateway
+    # volumes:
+    #   - ./torrc:/etc/tor/torrc:ro  # Optional, mount your own torrc configuration
+    restart: unless-stopped
+```
+
+Then start the container the usual way and you should be able to start proxifying requests to the Tor network.
+
+NB:
+
+- use socks5h with the **Plaintext HTTP client**
+- use socks5 with the **Playwright Chromium browser**
